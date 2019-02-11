@@ -32,9 +32,9 @@ Pour ces différents postes, nous avons fait:
   * visualisation de l'occurence des mots les plus fréquent par un diagramme en bar et par le wordcloud
   * définition des outils (logiciels ou applications) et visualisation ce ceux les plus important par un diagramme en bar et wordcloud
 
+> Un exemple des occurrences des outils les utilisé dans le cas de la data science
+![](https://github.com/Tantelitiana22/text_mining_fil_rouge/blob/master/image_file/word_clue_hist.png)
 
-
-![](/Users/anciencombattant/Desktop/wordcloud.jpeg)
-
-
+> Un exemple des mots les plus récurrents dans la data science
+![](https://github.com/Tantelitiana22/text_mining_fil_rouge/blob/master/image_file/word_cloud.png)
 
