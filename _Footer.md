@@ -1,11 +1,40 @@
-## Descriptif du projet
+# Descriptif du projet
+***
 
-Pour notre projet fil rouge, on souhaite faire du text mining. Pour les données d'application, on voudrait le faire sur une base de données contenant les offres d'emploies en data science aux Etats-Unis.Pour cela, on souhaite répondre aux questions suivantes:
-*  Quel type de talent les employeurs recherchent-ils lorsqu'ils embauchent un data scientist?
-* Quel endroit a le plus d'opportunités?
-* Quels sont les compétences, les outils, ou les diplômes demandés par les employeurs les plus recherchés  pour un poste de data scientist?
-* Quelle est la différence entre un data scientist, un data engineer et un data analyst?
-* Paut-on développer un algorithme de classification efficace pour différencier les trois types d’emplois ci-dessus?
+Pour notre projet fil rouge, nous allons travailler sur la classification (`text mining`) d'offre d'emploi au Etat Unis.
+Tout d'abord, nous allons diviser notre travail en trois parties:
 
-Voici le lien où se trouve les données que l'on veut utiliser :
-https://www.kaggle.com/sl6149/data-scientist-job-market-in-the-us
+* Scrapper les offres d'emploi sur le site "indeed" sur les différents types de poste suivant:
+  * **DATA SCIENCE**
+  * **DEVELOPPER**
+  * **ACTUARIAT**
+  * **DIGITAL MARKETING**
+
+
+* Analyse descriptives des données retenus
+
+* Traitement des données proprement dites.
+
+
+
+***
+### SCRAP
+Nous avons scrapper les offres dans différentes villes au USA pour les métiers cité ci-haut. Le but est de bien spécifier l'intitulé de l'offre, l'entreprise ayant publier l'offre, la localisation, le résumé du poste et la description du poste. Le lien vers les différents fichier se trouve à l'adresse suivante : `http....`
+
+### Analyse descriptive des données
+Tous les fichiers sont de la même forme c'est à dire contient les même variables comme décrit dans la partie scrap.
+Nous avons X lignes pour **DATA SCIENCE**, X lignes **DEVELOPPER**, X lignes pour **ACTUARIAT** et en fin X lignes pour **DIGITAL MARKETING**
+Pour ces différents postes, nous avons fait:
+  * filtrage sur les postes réellement appropriés par la variables intitulé du poste
+  * suppression des ponctuations
+  * transformer tout le text en minuscule
+  * construction du sac de mot (bag of word)
+  * visualisation de l'occurence des mots les plus fréquent par un diagramme en bar et par le wordcloud
+  * définition des outils (logiciels ou applications) et visualisation ce ceux les plus important par un diagramme en bar et wordcloud
+
+
+
+![](/Users/anciencombattant/Desktop/wordcloud.jpeg)
+
+
+
