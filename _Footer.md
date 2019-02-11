@@ -21,7 +21,7 @@ Tout d'abord, nous allons diviser notre travail en trois parties:
 ### SCRAP
 Nous avons scrapper les offres dans différentes villes au USA pour les métiers cité ci-haut. Le but est de bien spécifier l'intitulé de l'offre, l'entreprise ayant publier l'offre, la localisation, le résumé du poste et la description du poste. Le lien vers les différents fichier se trouve à l'adresse suivante : `http....`
 
-### Analyse descriptive des données
+### Nettoyage et analyse descriptive des données
 Tous les fichiers sont de la même forme c'est à dire contient les même variables comme décrit dans la partie scrap.
 Nous avons X lignes pour **DATA SCIENCE**, X lignes **DEVELOPPER**, X lignes pour **ACTUARIAT** et en fin X lignes pour **DIGITAL MARKETING**
 Pour ces différents postes, nous avons fait:
