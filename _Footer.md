@@ -25,6 +25,7 @@ Nous avons scrapper les offres dans différentes villes au USA pour les métiers
 Tous les fichiers sont de la même forme c'est à dire contient les même variables comme décrit dans la partie scrap.
 Nous avons X lignes pour **DATA SCIENCE**, X lignes **DEVELOPPER**, X lignes pour **ACTUARIAT** et en fin X lignes pour **DIGITAL MARKETING**
 Pour ces différents postes, nous avons fait:
+  * concatenation des données et rajout d'une colonne `labels`
   * filtrage sur les postes réellement appropriés par la variables intitulé du poste
   * suppression des ponctuations
   * transformer tout le text en minuscule
